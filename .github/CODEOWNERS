@@ -1,0 +1,29 @@
+# AeroShield CODEOWNERS — Security-Critical & Review-Gated Paths
+# Verified against actual repository layout in P0-T02..P0-T05.
+# Update @fluid-fx-master to the appropriate GitHub user(s) or team(s) if needed.
+
+# Privileged Windows SYSTEM service, WFP firewall, IPC dispatch, and helper commands
+/src/helper/windows/                                                @fluid-fx-master
+/src/helper/common/helper_commands.h                                @fluid-fx-master
+
+# Runtime executable signature verification and trust anchors
+/src/client/client-common/utils/executable_signature/               @fluid-fx-master
+
+# Engine-side privileged helper IPC and firewall controllers
+/src/client/engine/engine/helper/                                   @fluid-fx-master
+/src/client/engine/engine/firewall/                                 @fluid-fx-master
+
+# Installers, bootstrapper, uninstaller, and signed Windows drivers
+/src/installer/                                                     @fluid-fx-master
+/src/utils/windows/                                                 @fluid-fx-master
+
+# Build hardening, code signing, and branding configuration
+/CMakeLists.txt                                                     @fluid-fx-master
+/cmake/signing.cmake                                                @fluid-fx-master
+/cmake/packaging_windows.cmake                                      @fluid-fx-master
+/cmake/integrations/                                                @fluid-fx-master
+
+# Architecture & security decision records
+/docs/ENGINEERING_SPEC.md                                           @fluid-fx-master
+/docs/PLAYBOOK.md                                                   @fluid-fx-master
+/docs/agent/DECISIONS.md                                            @fluid-fx-master
